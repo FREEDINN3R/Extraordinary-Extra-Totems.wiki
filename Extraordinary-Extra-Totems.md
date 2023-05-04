@@ -1,2 +1,4 @@
 # Extraordinary Extra Totems
-This page serves as an exhaustive documentation for the mod. If this is your first time seeing this mod, I highly recommend trying it out for yourself before reading any further, as I've done my best to make it enjoyable even for players who know nothing about it.
+This section serves as an exhaustive documentation for the mod. If it's your first time ever seeing this mod, I highly recommend trying it out for yourself before reading any further, as I've done my best to make it enjoyable even for players who know nothing about it.
+
+[Check it out on CurseForge!](https://www.curseforge.com/minecraft/mc-mods/extraordinary-extra-totems)
