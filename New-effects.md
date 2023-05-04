@@ -1,0 +1,5 @@
+## Death’s Favor
+* While under this effect, the player's health cannot drop lower than 1 HP, making the player immortal; however, the player can still die from the /kill command, void damage, or the Death Stare event
+* While under this effect, the Death Stare event may occur randomly; this event deals damage to the player in the amount of MAX_HP – 1, which essentially means that the player will be immediately killed unless they have their HP maxed out. The damage dealt by Death Stare ignores all armor, Resistance effect, Absorption effect, and all other totems. On average, the Death Stare event happens about every 5 minutes of gameplay
+* Player has an ability to reflect Death Stare using another Ominous Totem of Undying, which will be consumed like usual while also increasing the Death’s Favor effect by one level. The higher the level of this effect, the more frequent the Death Stare events get.
+* While under this effect, the player can no longer use milk to clear their status effects
